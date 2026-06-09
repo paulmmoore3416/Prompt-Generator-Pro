@@ -1,0 +1,30 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+**/node_modules/
+**/dist/
+**/.next/
+**/.cache/
+**/.output/
+**/.nitro/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Build files
+**/build/
+**/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb
+
+# Local Supabase
+supabase/.temp/
+supabase/.storage/
